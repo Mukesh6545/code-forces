@@ -4,9 +4,9 @@ int main(){
     int n;
     cin>>n;
     if (n%2==0&&n>2){
-        printf ("YES");
+        cout<<"YES";
     }
     else{
-        printf("No");
+        cout<<"NO";
     }
 }
